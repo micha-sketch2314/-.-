@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>א.ב. פתרונות מיזוג | תיקון והתקנת מזגנים בקריית ביאליק – 24/7</title>
+  <meta name="description" content="א.ב. פתרונות מיזוג – שירות מקצועי לתיקון, התקנה וניקיון מזגנים בקריית ביאליק. זמין ראשון–שישי 24 שעות, מחיר הוגן, דירוג 5 כוכבים בגוגל. התקשרו: 052-317-2392" />
+  <meta name="keywords" content="תיקון מזגן קריית ביאליק, התקנת מזגן, ניקוי מזגן, שירות מזגנים, מיזוג אוויר, א.ב. פתרונות מיזוג, מזגן קריות" />
+  <meta name="robots" content="index, follow" />
+  <meta name="geo.region" content="IL" />
+  <meta name="geo.placename" content="קריית ביאליק" />
+  <meta property="og:title" content="א.ב. פתרונות מיזוג | קריית ביאליק" />
+  <meta property="og:description" content="תיקון, התקנה וניקיון מזגנים. שירות אמין 24/7 במחיר הוגן. דירוג 5 כוכבים בגוגל." />
+  <meta property="og:type" content="business.business" />
+  <meta property="og:locale" content="he_IL" />
+  <link rel="canonical" href="https://ab-mizug.co.il/" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HVACBusiness",
+    "name": "א.ב. פתרונות מיזוג",
+    "description": "שירות מקצועי לתיקון, התקנה וניקיון מזגנים בקריית ביאליק. זמין 24/7.",
+    "url": "https://ab-mizug.co.il",
+    "telephone": "+972-52-317-2392",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "גיורא 10",
+      "addressLocality": "קריית ביאליק",
+      "postalCode": "2708222",
+      "addressCountry": "IL"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "32.8333",
+      "longitude": "35.0833"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "00:00", "closes": "23:59" }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5",
+      "bestRating": "5",
+      "reviewCount": "3"
+    },
+    "priceRange": "₪₪",
+    "areaServed": ["קריית ביאליק", "קריית מוצקין", "קריית אתא", "חיפה"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --color-primary:  #1256A8;
+      --color-dark:     #0B1E3D;
+      --color-light:    #F2F8FF;
+      --color-accent:   #FF6B2B;
+      --color-ice:      #00C6E0;
+      --color-white:    #FFFFFF;
+      --color-gray:     #7A8FAD;
+      --color-border:   #D6E4F7;
+      --radius:         12px;
+      --shadow:         0 8px 32px rgba(18, 86, 168, 0.12);
+      --shadow-lg:      0 20px 60px rgba(18, 86, 168, 0.18);
+      --transition:     0.35s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      font-family: 'Heebo', sans-serif;
+      background: var(--color-white);
+      color: var(--color-dark);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    img { display: block; width: 100%; object-fit: cover; }
+    a { text-decoration: none; color: inherit; }
+
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    .section-pad { padding: 96px 0; }
+    .section-pad-sm { padding: 64px 0; }
+
+    .tag {
+      display: inline-block;
+      background: rgba(18,86,168,0.1);
+      color: var(--color-primary);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 100px;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--color-dark);
+    }
+
+    .section-sub {
+      font-size: 18px;
+      color: var(--color-gray);
+      margin-top: 12px;
+      max-width: 560px;
+    }
+
+    /* ANIMATIONS */
+    .reveal {
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(40px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(-40px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+    .delay-4 { transition-delay: 0.4s; }
+
+    /* HEADER */
+    .header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 999;
+      padding: 18px 0;
+      transition: background var(--transition), box-shadow var(--transition), padding var(--transition);
+    }
+    .header.scrolled {
+      background: var(--color-dark);
+      box-shadow: 0 2px 28px rgba(0,0,0,0.3);
+      padding: 10px 0;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .logo { display: flex; align-items: center; gap: 10px; }
+    .logo-icon {
+      width: 44px; height: 44px;
+      background: linear-gradient(135deg, var(--color-ice), var(--color-primary));
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; flex-shrink: 0;
+    }
+    .logo-text strong { display: block; font-size: 18px; font-weight: 800; color: var(--color-white); line-height: 1.1; }
+    .logo-text span { font-size: 12px; color: var(--color-ice); font-weight: 400; }
+
+    .header-nav { display: flex; align-items: center; gap: 32px; list-style: none; }
+    .header-nav a { color: rgba(255,255,255,0.8); font-size: 15px; font-weight: 500; transition: color var(--transition); }
+    .header-nav a:hover { color: var(--color-ice); }
+
+    .btn-call {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--color-accent); color: var(--color-white);
+      font-size: 15px; font-weight: 700;
+      padding: 11px 22px; border-radius: 100px; border: none; cursor: pointer;
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+      white-space: nowrap; font-family: inherit;
+    }
+    .btn-call:hover {
+      background: #e55a1e;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(255,107,43,0.4);
+    }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex; align-items: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, #081629 0%, #0f2d5c 55%, #1256A8 100%);
+    }
+    .hero-bg::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.025'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-particles { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+    .particle {
+      position: absolute; border-radius: 50%;
+      background: var(--color-ice);
+      animation: float-up linear infinite;
+    }
+    @keyframes float-up {
+      0%   { transform: translateY(0) rotate(0deg); opacity: 0; }
+      10%  { opacity: 0.25; }
+      90%  { opacity: 0.05; }
+      100% { transform: translateY(-110vh) rotate(540deg); opacity: 0; }
+    }
+    .hero-img-overlay { position: absolute; inset: 0; }
+    .hero-img-overlay img { height: 100%; object-position: center top; opacity: 0.14; filter: blur(1px); }
+
+    .hero-content { position: relative; z-index: 2; max-width: 680px; }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.18);
+      color: var(--color-white);
+      font-size: 13px; font-weight: 600;
+      padding: 7px 16px; border-radius: 100px;
+      backdrop-filter: blur(8px);
+      margin-bottom: 28px;
+    }
+    .hero-badge .stars { color: #FFD700; letter-spacing: 2px; }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 70px);
+      font-weight: 900;
+      color: var(--color-white);
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+    .hero h1 .highlight {
+      background: linear-gradient(90deg, var(--color-ice), #a8eeff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero p {
+      font-size: 20px;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 40px;
+      max-width: 540px; line-height: 1.65;
+    }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--color-accent); color: var(--color-white);
+      font-size: 18px; font-weight: 800;
+      padding: 16px 32px; border-radius: 100px;
+      border: none; cursor: pointer;
+      transition: all var(--transition);
+      box-shadow: 0 8px 24px rgba(255,107,43,0.45);
+      font-family: inherit;
+    }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 14px 36px rgba(255,107,43,0.58); }
+
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: transparent; color: var(--color-white);
+      font-size: 16px; font-weight: 600;
+      padding: 14px 28px; border-radius: 100px;
+      border: 2px solid rgba(255,255,255,0.3);
+      cursor: pointer; transition: all var(--transition);
+      font-family: inherit;
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.55); }
+
+    .hero-scroll {
+      position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      color: rgba(255,255,255,0.45); font-size: 12px;
+      animation: bounce 2.2s ease-in-out infinite;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50%       { transform: translateX(-50%) translateY(9px); }
+    }
+
+    /* TRUST BAR */
+    .trust-bar {
+      background: #081629;
+      padding: 26px 0;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+    .trust-items {
+      display: flex; flex-wrap: wrap;
+      justify-content: center; gap: 48px;
+    }
+    .trust-item { display: flex; align-items: center; gap: 12px; color: rgba(255,255,255,0.82); }
+    .trust-icon {
+      width: 42px; height: 42px;
+      background: rgba(0,198,224,0.12);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; flex-shrink: 0;
+    }
+    .trust-label strong { display: block; font-size: 15px; font-weight: 700; }
+    .trust-label span { font-size: 13px; color: rgba(255,255,255,0.45); }
+
+    /* SERVICES */
+    .services { background: var(--color-light); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px; margin-top: 56px;
+    }
+    .service-card {
+      background: var(--color-white);
+      border-radius: var(--radius);
+      padding: 40px 32px;
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow);
+      transition: transform var(--transition), box-shadow var(--transition);
+      position: relative; overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute; top: 0; right: 0; left: 0; height: 4px;
+      background: linear-gradient(90deg, var(--color-ice), var(--color-primary));
+      transform: scaleX(0); transform-origin: right;
+      transition: transform var(--transition);
+    }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+    .service-icon {
+      width: 64px; height: 64px; border-radius: 16px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 30px; margin-bottom: 24px;
+    }
+    .service-card h3 { font-size: 22px; font-weight: 800; margin-bottom: 12px; }
+    .service-card p { color: var(--color-gray); font-size: 15px; line-height: 1.7; }
+    .service-features { list-style: none; margin-top: 20px; display: flex; flex-direction: column; gap: 9px; }
+    .service-features li {
+      font-size: 14px; color: var(--color-dark);
+      display: flex; align-items: center; gap: 8px;
+    }
+    .service-features li::before { content: '✓'; color: var(--color-ice); font-weight: 800; flex-shrink: 0; }
+
+    /* WHY US */
+    .why-us { background: var(--color-white); }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px; margin-top: 56px;
+    }
+    .why-card { text-align: center; padding: 32px 20px; }
+    .why-number {
+      font-size: 58px; font-weight: 900; line-height: 1; margin-bottom: 8px;
+      background: linear-gradient(135deg, var(--color-primary), var(--color-ice));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .why-card h4 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .why-card p { font-size: 14px; color: var(--color-gray); }
+
+    /* GALLERY */
+    .gallery { background: var(--color-dark); padding: 96px 0; }
+    .gallery .section-title { color: var(--color-white); }
+    .gallery .section-sub { color: rgba(255,255,255,0.45); }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 16px; margin-top: 56px;
+    }
+    .gallery-item {
+      position: relative; overflow: hidden; border-radius: var(--radius);
+    }
+    .gallery-item img { transition: transform 0.7s ease; }
+    .gallery-item:hover img { transform: scale(1.07); }
+    .gallery-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, transparent 40%, rgba(8,22,41,0.88) 100%);
+      display: flex; align-items: flex-end; padding: 24px;
+      opacity: 0; transition: opacity var(--transition);
+    }
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+    .gallery-caption { color: var(--color-white); font-size: 16px; font-weight: 600; }
+
+    .gallery-main img { height: 500px; }
+    .gallery-col { display: flex; flex-direction: column; gap: 16px; }
+    .gallery-col .gallery-item img { height: 242px; }
+
+    /* HOW IT WORKS */
+    .how { background: var(--color-light); }
+    .steps {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 32px; margin-top: 56px; position: relative;
+    }
+    .steps::before {
+      content: '';
+      position: absolute; top: 36px; right: 16.6%; left: 16.6%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--color-ice), var(--color-primary), var(--color-ice));
+    }
+    .step { text-align: center; padding: 0 16px; position: relative; }
+    .step-num {
+      width: 72px; height: 72px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--color-primary), var(--color-ice));
+      color: var(--color-white); font-size: 28px; font-weight: 900;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 24px;
+      box-shadow: 0 8px 24px rgba(18,86,168,0.38);
+      position: relative; z-index: 1;
+    }
+    .step h4 { font-size: 20px; font-weight: 700; margin-bottom: 10px; }
+    .step p { font-size: 15px; color: var(--color-gray); }
+
+    /* REVIEWS */
+    .reviews { background: var(--color-white); }
+    .reviews-header { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+    .google-badge {
+      display: flex; align-items: center; gap: 12px;
+      background: var(--color-light);
+      border: 1px solid var(--color-border);
+      border-radius: 12px; padding: 14px 20px;
+    }
+    .google-logo {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: linear-gradient(135deg, #4285F4, #34A853);
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-weight: 900; font-size: 16px; flex-shrink: 0;
+    }
+    .google-info strong { display: block; font-size: 28px; font-weight: 900; color: var(--color-dark); line-height: 1; }
+    .google-info .stars-row { color: #FFD700; font-size: 16px; letter-spacing: 1px; }
+    .google-info span { font-size: 13px; color: var(--color-gray); }
+
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; }
+    .review-card {
+      background: var(--color-light); border: 1px solid var(--color-border);
+      border-radius: var(--radius); padding: 28px;
+      transition: box-shadow var(--transition), transform var(--transition);
+    }
+    .review-card:hover { box-shadow: var(--shadow); transform: translateY(-4px); }
+    .review-stars { color: #FFD700; font-size: 16px; margin-bottom: 14px; }
+    .review-text { font-size: 15px; color: var(--color-dark); line-height: 1.7; font-style: italic; margin-bottom: 20px; }
+    .reviewer { display: flex; align-items: center; gap: 12px; }
+    .reviewer-avatar {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--color-primary), var(--color-ice));
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-weight: 700; font-size: 14px; flex-shrink: 0;
+    }
+    .reviewer-name { font-size: 14px; font-weight: 700; }
+    .reviewer-meta { font-size: 12px; color: var(--color-gray); }
+
+    /* FAQ */
+    .faq { background: var(--color-light); }
+    .faq-list { max-width: 760px; margin: 56px auto 0; display: flex; flex-direction: column; gap: 12px; }
+    .faq-item {
+      background: var(--color-white); border: 1px solid var(--color-border);
+      border-radius: var(--radius); overflow: hidden;
+      transition: box-shadow var(--transition);
+    }
+    .faq-item:hover { box-shadow: var(--shadow); }
+    .faq-q {
+      width: 100%; background: none; border: none; text-align: right;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 24px; font-size: 17px; font-weight: 700; color: var(--color-dark);
+      cursor: pointer; font-family: inherit; gap: 16px;
+    }
+    .faq-arrow {
+      width: 28px; height: 28px; border-radius: 50%;
+      background: var(--color-light);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; font-size: 12px;
+      transition: transform var(--transition), background var(--transition), color var(--transition);
+    }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); background: var(--color-primary); color: white; }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.42s ease; }
+    .faq-item.open .faq-a { max-height: 300px; }
+    .faq-a-inner { padding: 0 24px 22px; font-size: 15px; color: var(--color-gray); line-height: 1.75; }
+
+    /* COVERAGE */
+    .coverage { background: var(--color-white); }
+    .coverage-inner {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 64px; align-items: center; margin-top: 56px;
+    }
+    .area-list {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 12px; list-style: none; margin-top: 24px;
+    }
+    .area-list li { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 500; }
+    .area-list li::before { content: '📍'; font-size: 16px; }
+
+    .map-block {
+      background: var(--color-light); border-radius: var(--radius);
+      height: 340px; border: 2px dashed var(--color-border);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 12px; color: var(--color-gray);
+    }
+    .map-block .map-icon { font-size: 52px; }
+    .map-block p { font-size: 16px; font-weight: 600; color: var(--color-dark); }
+    .map-block a { color: var(--color-primary); font-weight: 700; font-size: 14px; text-decoration: underline; }
+
+    /* CTA BAND */
+    .cta-band {
+      background: linear-gradient(135deg, #081629 0%, #0f2d5c 60%, var(--color-primary) 100%);
+      padding: 100px 0; text-align: center; position: relative; overflow: hidden;
+    }
+    .cta-band::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.025'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .cta-band h2 {
+      font-size: clamp(30px, 4vw, 50px); font-weight: 900; color: var(--color-white);
+      margin-bottom: 16px; position: relative;
+    }
+    .cta-band > .container > p {
+      font-size: 19px; color: rgba(255,255,255,0.68);
+      margin-bottom: 48px; position: relative;
+    }
+    .cta-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 16px; position: relative; }
+    .btn-cta-big {
+      display: inline-flex; align-items: center; gap: 12px;
+      background: var(--color-accent); color: var(--color-white);
+      font-size: 20px; font-weight: 800;
+      padding: 18px 42px; border-radius: 100px;
+      border: none; cursor: pointer;
+      transition: all var(--transition);
+      box-shadow: 0 8px 30px rgba(255,107,43,0.5);
+      font-family: inherit;
+    }
+    .btn-cta-big:hover { transform: translateY(-4px); box-shadow: 0 18px 44px rgba(255,107,43,0.62); }
+    .hours-note { margin-top: 28px; color: rgba(255,255,255,0.45); font-size: 14px; position: relative; }
+
+    /* FLOATING CTA */
+    .float-call {
+      position: fixed; bottom: 28px; left: 28px; z-index: 990;
+      display: flex; align-items: center; gap: 12px;
+      background: var(--color-accent); color: var(--color-white);
+      font-size: 15px; font-weight: 800;
+      padding: 14px 22px; border-radius: 100px;
+      box-shadow: 0 8px 28px rgba(255,107,43,0.52);
+      transition: all var(--transition);
+      animation: pulse-glow 2.8s ease-in-out infinite;
+    }
+    .float-call:hover { transform: translateY(-3px) scale(1.04); box-shadow: 0 14px 42px rgba(255,107,43,0.68); }
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 8px 28px rgba(255,107,43,0.5); }
+      50%       { box-shadow: 0 8px 44px rgba(255,107,43,0.82); }
+    }
+    .float-icon {
+      width: 34px; height: 34px; border-radius: 50%;
+      background: rgba(255,255,255,0.22);
+      display: flex; align-items: center; justify-content: center; font-size: 17px;
+      animation: ring 2s ease-in-out infinite;
+    }
+    @keyframes ring {
+      0%,100% { transform: rotate(0); }
+      10%      { transform: rotate(-18deg); }
+      20%      { transform: rotate(18deg); }
+      30%      { transform: rotate(-12deg); }
+      40%      { transform: rotate(12deg); }
+      50%      { transform: rotate(0); }
+    }
+
+    /* FOOTER */
+    .footer { background: var(--color-dark); padding: 64px 0 32px; border-top: 1px solid rgba(255,255,255,0.05); }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 48px; padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.07); }
+    .footer-brand p { font-size: 14px; color: rgba(255,255,255,0.48); margin-top: 16px; max-width: 280px; line-height: 1.7; }
+    .footer-col h5 { font-size: 15px; font-weight: 700; color: var(--color-white); margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid var(--color-ice); display: inline-block; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-links a { font-size: 14px; color: rgba(255,255,255,0.52); transition: color var(--transition); }
+    .footer-links a:hover { color: var(--color-ice); }
+    .footer-contact-item { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: rgba(255,255,255,0.58); margin-bottom: 12px; }
+
+    .hours-table { width: 100%; border-collapse: collapse; }
+    .hours-table td { font-size: 13px; color: rgba(255,255,255,0.55); padding: 5px 0; }
+    .hours-table td:last-child { text-align: left; color: rgba(255,255,255,0.75); }
+    .open-tag { display: inline-block; background: rgba(0,200,100,0.15); color: #00d472; font-size: 10px; font-weight: 700; padding: 1px 7px; border-radius: 100px; margin-left: 6px; }
+
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-top: 24px; }
+    .footer-bottom p { font-size: 13px; color: rgba(255,255,255,0.3); }
+
+    /* RESPONSIVE */
+    @media (max-width: 960px) {
+      .header-nav { display: none; }
+      .services-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .gallery-main img { height: 300px; }
+      .gallery-col { flex-direction: row; gap: 12px; }
+      .gallery-col .gallery-item img { height: 200px; }
+      .steps { grid-template-columns: 1fr; }
+      .steps::before { display: none; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .coverage-inner { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+    }
+    @media (max-width: 600px) {
+      .section-pad { padding: 64px 0; }
+      .hero-ctas { flex-direction: column; }
+      .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
+      .trust-items { flex-direction: column; gap: 20px; }
+      .hero-scroll { display: none; }
+      .cta-band { padding: 64px 0; }
+      .float-call span { display: none; }
+      .float-call { padding: 16px; border-radius: 50%; }
+      .float-icon { margin: 0; }
+      .area-list { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════ HEADER ══════════════════════════ -->
+<header class="header" id="header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="#hero" class="logo">
+        <div class="logo-icon">❄️</div>
+        <div class="logo-text">
+          <strong>א.ב. פתרונות מיזוג</strong>
+          <span>קריית ביאליק · 24/7</span>
+        </div>
+      </a>
+      <nav aria-label="ניווט ראשי">
+        <ul class="header-nav">
+          <li><a href="#services">שירותים</a></li>
+          <li><a href="#gallery">עבודות</a></li>
+          <li><a href="#reviews">ביקורות</a></li>
+          <li><a href="#faq">שאלות</a></li>
+          <li><a href="#contact">יצירת קשר</a></li>
+        </ul>
+      </nav>
+      <a href="tel:0523172392" class="btn-call">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        052-317-2392
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════════ HERO ══════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-img-overlay" aria-hidden="true">
+    <img src="photo2.jpg" alt="" />
+  </div>
+  <div class="hero-particles" id="particles" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="stars">★★★★★</span>
+        5.0 בגוגל · שירות אמין מזה שנים
+      </div>
+      <h1>
+        המזגן שלך קרס?<br />
+        <span class="highlight">אנחנו כאן – 24/7</span>
+      </h1>
+      <p>
+        תיקון, התקנה וניקיון מזגנים בקריית ביאליק והסביבה.
+        הגעה מהירה, אבחון מדויק, מחיר הוגן – בלי הפתעות.
+      </p>
+      <div class="hero-ctas">
+        <a href="tel:0523172392" class="btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          התקשרו עכשיו
+        </a>
+        <a href="#services" class="btn-secondary">לכל השירותים ↓</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">
+    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    גלול מטה
+  </div>
+</section>
+
+<!-- ══════════════════════════ TRUST BAR ══════════════════════════ -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-items">
+      <div class="trust-item reveal delay-1">
+        <div class="trust-icon">⭐</div>
+        <div class="trust-label"><strong>5.0 בגוגל</strong><span>ביקורות אמיתיות</span></div>
+      </div>
+      <div class="trust-item reveal delay-2">
+        <div class="trust-icon">⏰</div>
+        <div class="trust-label"><strong>פתוח 24/7</strong><span>ראשון עד שישי</span></div>
+      </div>
+      <div class="trust-item reveal delay-3">
+        <div class="trust-icon">🛠️</div>
+        <div class="trust-label"><strong>כל סוגי המזגנים</strong><span>ספליט, מרכזי, מיני מרכזי</span></div>
+      </div>
+      <div class="trust-item reveal delay-4">
+        <div class="trust-icon">💰</div>
+        <div class="trust-label"><strong>מחיר הוגן</strong><span>ללא חיובים מוסתרים</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════ SERVICES ══════════════════════════ -->
+<section class="services section-pad" id="services">
+  <div class="container">
+    <div class="reveal">
+      <span class="tag">מה אנחנו עושים</span>
+      <h2 class="section-title">פתרון מלא לכל צורך מיזוג</h2>
+      <p class="section-sub">תיקון התקנה וניקיון של כל סוגי המזגנים – שירות אמין במחיר הוגן</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal delay-1">
+        <div class="service-icon" style="background:rgba(18,86,168,0.1)">🔧</div>
+        <h3>תיקון מזגנים</h3>
+        <p>האבחון מגיע אלינו, לא אליכם. מתקנים תקלות בשטח – מהר, מדויק, ללא ניחושים.</p>
+        <ul class="service-features">
+          <li>אבחון מקצועי בשטח</li>
+          <li>תיקון דליפות גז</li>
+          <li>תיקון יחידות פנים וחוץ</li>
+          <li>החלפת חלפים מקוריים</li>
+        </ul>
+      </div>
+      <div class="service-card reveal delay-2">
+        <div class="service-icon" style="background:rgba(0,198,224,0.1)">❄️</div>
+        <h3>התקנת מזגנים</h3>
+        <p>התקנה מקצועית עם סיום מסודר. עבודה נקייה, חיבורים תקינים, ביצועים מלאים מהיום הראשון.</p>
+        <ul class="service-features">
+          <li>התקנה מלאה של ספליט</li>
+          <li>מערכות מיני מרכזי</li>
+          <li>קידוח והובלת תשתיות</li>
+          <li>הגדרה ובדיקה סופית</li>
+        </ul>
+      </div>
+      <div class="service-card reveal delay-3">
+        <div class="service-icon" style="background:rgba(255,107,43,0.1)">🌿</div>
+        <h3>ניקיון מזגנים</h3>
+        <p>מזגן מלוכלך עובד קשה יותר, חולה יותר ואוכל יותר חשמל. ניקוי מקצועי פעם בשנה – מספיק.</p>
+        <ul class="service-features">
+          <li>ניקיון מסנני אוויר</li>
+          <li>חיטוי לחלקים פנימיים</li>
+          <li>בדיקת לחץ גז</li>
+          <li>ניקוי יחידת החוץ</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ WHY US ══════════════════════════ -->
+<section class="why-us section-pad-sm">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="tag">למה לבחור בנו</span>
+      <h2 class="section-title">הסיבות שלקוחות חוזרים אלינו</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal delay-1">
+        <div class="why-number" data-count="5">0</div>
+        <h4>כוכבים בגוגל</h4>
+        <p>הדירוג הגבוה ביותר שאפשר לקבל</p>
+      </div>
+      <div class="why-card reveal delay-2">
+        <div class="why-number" data-count="24">0</div>
+        <h4>שעות זמינות</h4>
+        <p>ראשון–שישי, כל השנה, כל שעה</p>
+      </div>
+      <div class="why-card reveal delay-3">
+        <div class="why-number" data-count="100">0</div>
+        <h4>% שקיפות מחיר</h4>
+        <p>אין חיובים מפתיעים אחרי העבודה</p>
+      </div>
+      <div class="why-card reveal delay-4">
+        <div class="why-number" data-count="1">0</div>
+        <h4>ביקור בדרך כלל מספיק</h4>
+        <p>תיקון נכון מהפעם הראשונה</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ GALLERY ══════════════════════════ -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="reveal">
+      <span class="tag" style="background:rgba(0,198,224,0.15);color:var(--color-ice)">עבודות שלנו</span>
+      <h2 class="section-title">ראו אותנו בפעולה</h2>
+      <p class="section-sub">כל עבודה מסתיימת בסדר גמור – כאילו לא היינו כאן</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item gallery-main">
+        <img src="photo3.jpg" alt="עבודת גז מקצועית על הגג – א.ב. פתרונות מיזוג" loading="lazy" />
+        <div class="gallery-overlay"><span class="gallery-caption">עבודת גז מקצועית על הגג</span></div>
+      </div>
+      <div class="gallery-col">
+        <div class="gallery-item">
+          <img src="photo2.jpg" alt="התקנת יחידת חוץ – א.ב. פתרונות מיזוג" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">התקנת יחידת חוץ</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="photo1.jpg" alt="קידוח גג לצינורות מיזוג – א.ב. פתרונות מיזוג" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">קידוח ותשתיות גג</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ HOW IT WORKS ══════════════════════════ -->
+<section class="how section-pad" id="how">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="tag">איך זה עובד</span>
+      <h2 class="section-title">שלושה צעדים פשוטים</h2>
+      <p class="section-sub" style="margin:12px auto 0">מהשיחה הראשונה ועד מזגן שעובד – בלי כאב ראש</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal delay-1">
+        <div class="step-num">1</div>
+        <h4>מתקשרים אלינו</h4>
+        <p>מספרים מה הבעיה – אנחנו מקשיבים, שואלים את השאלות הנכונות, ונותנים הערכה ראשונית בטלפון.</p>
+      </div>
+      <div class="step reveal delay-2">
+        <div class="step-num">2</div>
+        <h4>מגיעים אליכם</h4>
+        <p>אבחון מקצועי בשטח. לא ניחושים – אבחון. נספר לכם בדיוק מה הבעיה ומה זה יעלה לפני שנתחיל.</p>
+      </div>
+      <div class="step reveal delay-3">
+        <div class="step-num">3</div>
+        <h4>המזגן עובד</h4>
+        <p>תיקון מלא, בדיקה כפולה, ועצות לשמירת הציוד. יוצאים רק כשאתם מרוצים.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ REVIEWS ══════════════════════════ -->
+<section class="reviews section-pad" id="reviews">
+  <div class="container">
+    <div class="reviews-header reveal">
+      <div>
+        <span class="tag">מה אומרים עלינו</span>
+        <h2 class="section-title">ביקורות אמיתיות מלקוחות</h2>
+      </div>
+      <div class="google-badge">
+        <div class="google-logo">G</div>
+        <div class="google-info">
+          <strong>5.0</strong>
+          <div class="stars-row">★★★★★</div>
+          <span>Google Reviews</span>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card reveal delay-1">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"שירות מדהים! הגיעו תוך שעה, אבחנו את הבעיה מיד ותיקנו הכל בביקור אחד. מחיר הוגן לגמרי. ממליץ בחום!"</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">ד</div>
+          <div>
+            <div class="reviewer-name">דוד כהן</div>
+            <div class="reviewer-meta">קריית ביאליק · Google</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal delay-2">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"תיקון, התקנה וניקיון של כל סוגי המזגנים. שירות אמין ומחיר הוגן! בדיוק מה שהיה כתוב – ובדיוק מה שקיבלתי."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">מ</div>
+          <div>
+            <div class="reviewer-name">מיכל לוי</div>
+            <div class="reviewer-meta">קריות · Google</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal delay-3">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"פניתי בשעה מאוחרת בגלל מזגן שפסק לעבוד בחום. הגיעו תוך זמן קצר, עבדו מקצועי ועזבו הכל נקי. שירות מעולה."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">א</div>
+          <div>
+            <div class="reviewer-name">אורן ברנשטיין</div>
+            <div class="reviewer-meta">קריית מוצקין · Google</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ FAQ ══════════════════════════ -->
+<section class="faq section-pad" id="faq">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="tag">שאלות נפוצות</span>
+      <h2 class="section-title">תשובות לשאלות הכי נפוצות</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q">כמה זמן לוקח להגיע אלי?<span class="faq-arrow">▼</span></button>
+        <div class="faq-a"><div class="faq-a-inner">בדרך כלל מגיעים תוך 1–3 שעות מהשיחה. בשעות עמוסות ייתכן עיכוב קל – אבל תמיד נעדכן אתכם.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">האם גובים עלות ביקור בנפרד?<span class="faq-arrow">▼</span></button>
+        <div class="faq-a"><div class="faq-a-inner">עלות האבחון ברורה מראש. אם מתקנים – עלות הביקור נכללת בתיקון. לא יהיו הפתעות בחשבון הסופי.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">אילו מזגנים אתם מטפלים?<span class="faq-arrow">▼</span></button>
+        <div class="faq-a"><div class="faq-a-inner">כל סוגי המזגנים: ספליט ביתי, מיני מרכזי, מרכזי (דאקט), מזגן נייד, קסטה מסחרית. כמעט כל מותג – Tadiran, Electra, LG, Samsung, Mitsubishi, Daikin ועוד.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">כמה עולה ניקיון מזגן?<span class="faq-arrow">▼</span></button>
+        <div class="faq-a"><div class="faq-a-inner">המחיר תלוי בסוג המזגן ומצבו. נספר לכם את המחיר המדויק לפני שנתחיל – ולא נחרוג ממנו.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">האם אתם עובדים בשבת?<span class="faq-arrow">▼</span></button>
+        <div class="faq-a"><div class="faq-a-inner">לא. אנחנו נחים בשבת. שאר ימות השבוע – כולל שישי – אנחנו פתוחים 24 שעות.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">באילו אזורים אתם עובדים?<span class="faq-arrow">▼</span></button>
+        <div class="faq-a"><div class="faq-a-inner">בעיקר קריית ביאליק, קריית מוצקין, קריית אתא, וחיפה. לאזורים נוספים – צרו קשר ונראה מה אפשר לעשות.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">האם אפשר לקבל אחריות על התיקון?<span class="faq-arrow">▼</span></button>
+        <div class="faq-a"><div class="faq-a-inner">כן. כל תיקון מגובה באחריות על החלפים ועל העבודה. אם הבעיה חוזרת – חוזרים אנחנו.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ COVERAGE ══════════════════════════ -->
+<section class="coverage section-pad">
+  <div class="container">
+    <div class="reveal">
+      <span class="tag">אזורי שירות</span>
+      <h2 class="section-title">מגיעים אלינו – ואליכם</h2>
+      <p class="section-sub">מבוססים בקריית ביאליק, נותנים שירות לכל אזור הקריות וחיפה</p>
+    </div>
+    <div class="coverage-inner">
+      <div class="reveal-right">
+        <h3 style="font-size:22px;font-weight:800;margin-bottom:8px">אזורי הכיסוי שלנו</h3>
+        <p style="color:var(--color-gray);font-size:15px">מגיעים לכל נקודה באזורים הבאים, בדרך כלל תוך שעות ספורות מהשיחה:</p>
+        <ul class="area-list">
+          <li>קריית ביאליק</li>
+          <li>קריית מוצקין</li>
+          <li>קריית אתא</li>
+          <li>קריית ים</li>
+          <li>חיפה</li>
+          <li>עכו</li>
+          <li>נשר</li>
+          <li>טירת הכרמל</li>
+        </ul>
+        <a href="tel:0523172392" class="btn-primary" style="margin-top:32px;display:inline-flex">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          בדקו אם אנחנו מגיעים אליכם
+        </a>
+      </div>
+      <div class="reveal-left">
+        <div class="map-block">
+          <div class="map-icon">🗺️</div>
+          <p>גיורא 10, קריית ביאליק</p>
+          <a href="https://maps.google.com/?q=גיורא+10+קריית+ביאליק" target="_blank" rel="noopener noreferrer">פתח ב-Google Maps ←</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ CTA BAND ══════════════════════════ -->
+<section class="cta-band">
+  <div class="container">
+    <h2 class="reveal">המזגן לא מחכה לנוחות שלכם.</h2>
+    <p class="reveal delay-1">התקשרו עכשיו – מגיעים אליכם היום.</p>
+    <div class="cta-actions reveal delay-2">
+      <a href="tel:0523172392" class="btn-cta-big">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        052-317-2392
+      </a>
+    </div>
+    <p class="hours-note reveal delay-3">פתוח ראשון–שישי 24/7 · שבת: סגור</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════ FOOTER ══════════════════════════ -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-icon">❄️</div>
+          <div class="logo-text">
+            <strong>א.ב. פתרונות מיזוג</strong>
+            <span>שירות מזגנים · קריית ביאליק</span>
+          </div>
+        </div>
+        <p>שירות מקצועי לתיקון, התקנה וניקיון מזגנים. שירות אמין, מחיר הוגן, ביצועים מלאים.</p>
+        <div style="margin-top:18px;display:flex;align-items:center;gap:8px">
+          <span style="color:#FFD700;font-size:18px;letter-spacing:2px">★★★★★</span>
+          <span style="color:rgba(255,255,255,0.45);font-size:13px">5.0 · Google Reviews</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>שעות פעילות</h5>
+        <table class="hours-table">
+          <tr><td>ראשון</td><td><span class="open-tag">פתוח</span>24 שעות</td></tr>
+          <tr><td>שני</td><td><span class="open-tag">פתוח</span>24 שעות</td></tr>
+          <tr><td>שלישי</td><td><span class="open-tag">פתוח</span>24 שעות</td></tr>
+          <tr><td>רביעי</td><td><span class="open-tag">פתוח</span>24 שעות</td></tr>
+          <tr><td>חמישי</td><td><span class="open-tag">פתוח</span>24 שעות</td></tr>
+          <tr><td>שישי</td><td><span class="open-tag">פתוח</span>24 שעות</td></tr>
+          <tr><td style="color:rgba(255,255,255,0.3)">שבת</td><td style="color:rgba(255,255,255,0.3)">סגור</td></tr>
+        </table>
+      </div>
+      <div class="footer-col">
+        <h5>יצירת קשר</h5>
+        <div class="footer-contact-item">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.32h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9A16 16 0 0 0 15 16.09l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <a href="tel:0523172392" style="color:var(--color-ice);font-weight:700">052-317-2392</a>
+        </div>
+        <div class="footer-contact-item">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>גיורא 10, קריית ביאליק 2708222</span>
+        </div>
+        <div style="margin-top:20px">
+          <a href="tel:0523172392" class="btn-call" style="font-size:14px;padding:10px 20px">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+            התקשרו עכשיו
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 א.ב. פתרונות מיזוג · כל הזכויות שמורות</p>
+      <p>תיקון מזגנים · התקנת מזגנים · ניקיון מזגנים · קריית ביאליק</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════ FLOATING CTA ══════════════════════════ -->
+<a href="tel:0523172392" class="float-call" aria-label="התקשרו עכשיו – 052-317-2392">
+  <div class="float-icon">📞</div>
+  <span>052-317-2392</span>
+</a>
+
+<!-- ══════════════════════════ JS ══════════════════════════ -->
+<script>
+  // Header scroll effect
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 60);
+  }, { passive: true });
+
+  // Scroll reveal via IntersectionObserver
+  const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  revealEls.forEach(el => io.observe(el));
+
+  // Animated counters
+  function animateCount(el, to, ms = 1800) {
+    let start;
+    const tick = (t) => {
+      if (!start) start = t;
+      const p = Math.min((t - start) / ms, 1);
+      el.textContent = Math.round((1 - Math.pow(1 - p, 3)) * to);
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+  const cio = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { animateCount(e.target, +e.target.dataset.count); cio.unobserve(e.target); }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('[data-count]').forEach(el => cio.observe(el));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    });
+  });
+
+  // Hero particle system
+  (function() {
+    const c = document.getElementById('particles');
+    for (let i = 0; i < 20; i++) {
+      const p = document.createElement('div');
+      p.className = 'particle';
+      const s = Math.random() * 5 + 2;
+      Object.assign(p.style, {
+        width: s + 'px', height: s + 'px',
+        left: Math.random() * 100 + '%',
+        bottom: (Math.random() * -15) + '%',
+        animationDuration: (Math.random() * 14 + 8) + 's',
+        animationDelay: (Math.random() * 12) + 's',
+        opacity: '0'
+      });
+      c.appendChild(p);
+    }
+  })();
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const t = document.querySelector(a.getAttribute('href'));
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+</script>
+</body>
+</html>
